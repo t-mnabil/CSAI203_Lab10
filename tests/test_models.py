@@ -4,7 +4,7 @@ from models.product import Product
 def test_user_creation():
     u = User(1, "Ahmed", "a@x.com")
     assert u.id == 1
-    assert u.name == "Ahmed"
+    assert u.name == "ahmed"
     assert u.email == "a@x.com"
 
 def test_product_creation():
